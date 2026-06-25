@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>hi，zoe：happy birthday~</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="page">
+    <section class="hero" aria-label="birthday cover">
+      <img class="main-bear" src="assets/bear/bear.png" alt="" />
+
+      <div class="greeting">
+        <p class="line-one">hi，zoe：</p>
+        <p class="line-two">happy birthday~</p>
+      </div>
+
+      <div class="music-mini" aria-label="background music">
+        <button class="music-button" id="playButton" type="button" aria-label="播放或暂停背景音乐">
+          <span id="playIcon">▶</span>
+        </button>
+
+        <div class="wave" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+
+        <audio id="bgm" loop preload="metadata">
+          <source src="assets/music/bgm.mp3" type="audio/mpeg" />
+        </audio>
+      </div>
+    </section>
+
+    <section class="gallery" aria-label="photo gallery">
+      <article class="photo-card photo-card-large">
+        <span class="tape tape-left"></span>
+        <img src="assets/photos/photo1.jpg" alt="" />
+      </article>
+
+      <article class="photo-card">
+        <span class="tape tape-right"></span>
+        <img src="assets/photos/photo2.jpg" alt="" />
+      </article>
+
+      <article class="photo-card">
+        <span class="tape tape-left"></span>
+        <img src="assets/photos/photo3.jpg" alt="" />
+      </article>
+
+      <article class="photo-card">
+        <span class="tape tape-right"></span>
+        <img src="assets/photos/photo4.jpg" alt="" />
+      </article>
+
+      <article class="photo-card">
+        <span class="tape tape-left"></span>
+        <img src="assets/photos/photo5.jpg" alt="" />
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
